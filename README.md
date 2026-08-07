@@ -21,6 +21,7 @@ The ML training and prediction codes are compatible with Python 3 and the follow
 
 ## Contact
 Chadawan Khamdang, SUNY Binghamton (ckhamdang@binghamton.edu)
+
 Mengen Wang, University of North Carolina at Chapel Hill (mewang@unc.edu)
 
 
