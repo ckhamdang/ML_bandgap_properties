@@ -1,6 +1,8 @@
 # ML for band gap prediction in halide perovskites
 This repository contains the data and codes used in our study of band gap properties in halide based perovskites using machine learning. The band gap dataset includes both reference data and DFT calculated data for A2BX6 compounds in cubic and rhombohedral structures. 
 
+![Overview of the machine-learning framework](TOC.jpeg)
+
 The optimized structures of cubic and rhombohedral A2BX6 are provided in the "A2BX6 structures" folder.
 
 Analysis of the effects of A-site, B-site, and X-site elements on band gap energies is provided in the "Eg analysis" folder.  The original band gap data from the reference dataset, together with the DFT-calculated band gaps for cubic and rhombohedral A2BX6 structures, are also included in this folder.
